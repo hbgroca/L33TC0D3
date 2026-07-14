@@ -57,6 +57,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConcatenateArrayWithReverse
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegerToRoman", "IntegerToRoman\IntegerToRoman.csproj", "{258D5D80-86B8-4319-A09E-927C5E38411E}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DigitFrequencyScore", "DigitFrequencyScore\DigitFrequencyScore.csproj", "{47A57278-32C4-47E6-B968-1210F77550F1}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -171,6 +173,10 @@ Global
 		{258D5D80-86B8-4319-A09E-927C5E38411E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{258D5D80-86B8-4319-A09E-927C5E38411E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{258D5D80-86B8-4319-A09E-927C5E38411E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{47A57278-32C4-47E6-B968-1210F77550F1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{47A57278-32C4-47E6-B968-1210F77550F1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{47A57278-32C4-47E6-B968-1210F77550F1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{47A57278-32C4-47E6-B968-1210F77550F1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
