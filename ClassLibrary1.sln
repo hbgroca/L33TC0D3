@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 17
-VisualStudioVersion = 17.13.35828.75
+# Visual Studio Version 18
+VisualStudioVersion = 18.7.11903.348 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MinimumNumberOfOperationsToMakeElementsInArrayDistinct", "..\ConsoleApp1\MinimumNumberOfOperationsToMakeElementsInArrayDistinct.csproj", "{E6DF67D6-ABDB-4624-A3A5-BDA67C208C62}"
 EndProject
@@ -50,6 +50,12 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TwoSum", "TwoSum\TwoSum.csproj", "{36056B19-1925-4ED7-B7CC-63389BA7CF9B}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ValidParentheses", "ValidParentheses\ValidParentheses.csproj", "{EB41F7DE-FB5D-4F49-BEED-F6480159C155}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FindTheDegreeOfEachVertex2", "FindTheDegreeOfEachVertex2\FindTheDegreeOfEachVertex2.csproj", "{50B8826C-B2F2-4E56-8C24-96A1B57092A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConcatenateArrayWithReverse", "ConcatenateArrayWithReverse\ConcatenateArrayWithReverse.csproj", "{F23824A3-1033-4606-8E84-4F9E9F8FB65C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "IntegerToRoman", "IntegerToRoman\IntegerToRoman.csproj", "{258D5D80-86B8-4319-A09E-927C5E38411E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -153,6 +159,18 @@ Global
 		{EB41F7DE-FB5D-4F49-BEED-F6480159C155}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{EB41F7DE-FB5D-4F49-BEED-F6480159C155}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{EB41F7DE-FB5D-4F49-BEED-F6480159C155}.Release|Any CPU.Build.0 = Release|Any CPU
+		{50B8826C-B2F2-4E56-8C24-96A1B57092A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{50B8826C-B2F2-4E56-8C24-96A1B57092A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{50B8826C-B2F2-4E56-8C24-96A1B57092A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{50B8826C-B2F2-4E56-8C24-96A1B57092A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F23824A3-1033-4606-8E84-4F9E9F8FB65C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F23824A3-1033-4606-8E84-4F9E9F8FB65C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F23824A3-1033-4606-8E84-4F9E9F8FB65C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F23824A3-1033-4606-8E84-4F9E9F8FB65C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{258D5D80-86B8-4319-A09E-927C5E38411E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{258D5D80-86B8-4319-A09E-927C5E38411E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{258D5D80-86B8-4319-A09E-927C5E38411E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{258D5D80-86B8-4319-A09E-927C5E38411E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
